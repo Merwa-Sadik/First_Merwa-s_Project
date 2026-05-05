@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">UniPlanner</string>
+    <string name="total_tasks">Total Tasks</string>
+    <string name="completed">Completed</string>
+    <string name="todays_tasks">Today\'s Tasks</string>
+    <string name="upcoming_tasks">Upcoming Tasks</string>
+    <string name="view_all_tasks">View All Tasks</string>
+    <string name="add_new_task">Add New Task</string>
+    <string name="search_hint">Search tasks...</string>
+    <string name="all">All</string>
+    <string name="today">Today</string>
+    <string name="upcoming">Upcoming</string>
+    <string name="course_hint">e.g. Mobile App Development</string>
+    <string name="title_hint">e.g. Midterm Project</string>
+    <string name="desc_hint">Details about the task...</string>
+    <string name="deadline_hint">YYYY-MM-DD</string>
+    <string name="save_task">SAVE TASK</string>
+    <string name="update_task">UPDATE TASK</string>
+    <string name="no_tasks_today">No tasks for today!</string>
+    <string name="no_upcoming_tasks">No upcoming tasks.</string>
+</resources>
